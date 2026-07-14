@@ -1,0 +1,11 @@
+services:
+  forgejo:
+    image: codeberg.org/forgejo/forgejo:14
+    ports:
+      - 3100:3000
+      - 222:22
+    environment:
+      USER_UID: ''
+      USER_GID: ''
+    volumes:
+      - /workspaces/test-port/forgejo:/data
